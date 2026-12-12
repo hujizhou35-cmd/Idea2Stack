@@ -1,0 +1,17 @@
+{
+  "name": "idea2stack",
+  "owner": {
+    "name": "Jizhou Hu"
+  },
+  "metadata": {
+    "description": "Technology selection for people with a software idea."
+  },
+  "plugins": [
+    {
+      "name": "idea2stack",
+      "source": "./",
+      "description": "Decide what to reuse, adapt or build.",
+      "version": "1.0.0"
+    }
+  ]
+}

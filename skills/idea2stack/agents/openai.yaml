@@ -1,0 +1,4 @@
+interface:
+  display_name: "Idea2Stack"
+  short_description: "Compare existing software and choose a stack you can explain."
+  default_prompt: "Use $idea2stack to explore my idea, check real projects, and help me choose a technology stack."

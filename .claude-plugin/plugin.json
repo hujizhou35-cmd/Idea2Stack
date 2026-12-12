@@ -1,0 +1,18 @@
+{
+  "name": "idea2stack",
+  "version": "1.0.0",
+  "description": "Investigate existing software and choose what to reuse, adapt or build.",
+  "author": {
+    "name": "Jizhou Hu",
+    "url": "https://github.com/hujizhou35-cmd"
+  },
+  "homepage": "https://github.com/hujizhou35-cmd/Idea2Stack",
+  "repository": "https://github.com/hujizhou35-cmd/Idea2Stack",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "technology-selection",
+    "research",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "idea2stack",
+  "version": "1.0.0",
+  "description": "Investigate existing software and choose what to reuse, adapt or build.",
+  "author": {
+    "name": "Jizhou Hu",
+    "url": "https://github.com/hujizhou35-cmd"
+  },
+  "homepage": "https://github.com/hujizhou35-cmd/Idea2Stack",
+  "repository": "https://github.com/hujizhou35-cmd/Idea2Stack",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "technology-selection",
+    "research",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Idea2Stack",
+    "shortDescription": "Choose a stack and understand the tradeoffs.",
+    "longDescription": "Start with a software idea. Compare real projects, decide what to reuse and leave with one technical brief for a developer or coding agent.",
+    "developerName": "Jizhou Hu",
+    "category": "Productivity",
+    "defaultPrompt": "Use Idea2Stack to find existing solutions and recommend a stack for my idea."
+  }
+}

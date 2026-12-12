@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Idea2Stack">
+  <rect width="512" height="512" rx="106" fill="#103f39"/>
+  <g transform="translate(256 256) scale(1.17)" stroke-width="10" stroke="#103f39" stroke-linejoin="round">
+    <path d="M-158 -6 L-11 -70 Q0 -75 11 -70 L158 -6 Q171 0 158 6 L11 70 Q0 75 -11 70 L-158 6 Q-171 0 -158 -6Z" transform="translate(0 63)" fill="#5ba294"/>
+    <path d="M-158 -6 L-11 -70 Q0 -75 11 -70 L158 -6 Q171 0 158 6 L11 70 Q0 75 -11 70 L-158 6 Q-171 0 -158 -6Z" fill="#acd4bf"/>
+    <path d="M-158 -6 L-11 -70 Q0 -75 11 -70 L158 -6 Q171 0 158 6 L11 70 Q0 75 -11 70 L-158 6 Q-171 0 -158 -6Z" transform="translate(0 -63)" fill="#fffbef"/>
+    <path d="M0 -97 Q4 -69 56 -63 Q4 -57 0 -29 Q-4 -57 -56 -63 Q-4 -69 0 -97" stroke="none" fill="#c27b25"/>
+  </g>
+</svg>

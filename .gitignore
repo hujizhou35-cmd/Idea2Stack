@@ -1,0 +1,15 @@
+/dist/
+/.local/
+/build/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/.idea/
+/.vscode/
+/TECH_STACK*.md
+/.claude/
+/.codex/
